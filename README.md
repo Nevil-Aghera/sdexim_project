@@ -6,7 +6,7 @@ SDEXIM is designed for an agricultural import-export business that supplies prod
 The application contains two main parts:
 Public Website: Presents company information, products, export details, downloadable catalogs, and a contact/inquiry form.
 Admin Panel: Provides authorized administrators with tools to manage website content and business records.
-✨ Key Features
+✨ Key Features 
 🏠 Home Page & Slider: Displays the business website homepage with dynamic slider images.
 🏢 About Us: Presents company information and business details.
 🌾 Product Management: Displays agricultural products with names, codes, descriptions, specifications, and photographs.
