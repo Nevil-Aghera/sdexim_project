@@ -1,0 +1,109 @@
+/*--------------------------------------------------------------
+# Custom Page Spacing
+--------------------------------------------------------------*/
+.page-top-space {
+  padding-top: 50px !important;
+}
+
+@media (max-width: 768px) {
+  .page-top-space {
+    padding-top: 30px !important;
+  }
+}
+
+/* Remove extra top margins on the first heading or container inside the top section */
+.page-top-space h1:first-child,
+.page-top-space h2:first-child,
+.page-top-space h3:first-child,
+.page-top-space h4:first-child,
+.page-top-space h5:first-child,
+.page-top-space h6:first-child,
+.page-top-space .container > .row:first-child > div:first-child > h4:first-child {
+  margin-top: 0 !important;
+}
+
+/*--------------------------------------------------------------
+# Contact Form Dropdown UI Fix
+--------------------------------------------------------------*/
+.contact-one__form {
+  position: relative;
+  z-index: 11;
+}
+
+/* Ensure the control container has proper positioning context */
+.contact-one__form .form-one__control {
+  position: relative;
+}
+
+/* Elevation for the active dropdown container */
+.contact-one__form .form-one__control:has(.bootstrap-select.show),
+.contact-one__form .form-one__control:focus-within {
+  z-index: 1050;
+}
+
+/* Dropdown styling to keep it strictly positioned and contained within form card */
+.contact-one__form .bootstrap-select {
+  position: relative !important;
+  width: 100% !important;
+}
+
+.contact-one__form .bootstrap-select > .dropdown-menu {
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  max-height: 200px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  margin-top: 2px !important;
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+  border-radius: 4px !important;
+  border: 1px solid var(--floens-border-color, #DED8D3) !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+  z-index: 1050 !important;
+  box-sizing: border-box !important;
+}
+
+.contact-one__form .bootstrap-select .dropdown-menu .inner,
+.contact-one__form .bootstrap-select .dropdown-menu.inner {
+  max-height: 195px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+.contact-one__form .bootstrap-select .dropdown-menu > li > a {
+  padding: 10px 18px !important;
+  white-space: normal !important;
+  word-break: break-word !important;
+}
+
+/* Custom smooth scrollbar for dropdown menu */
+.contact-one__form .bootstrap-select > .dropdown-menu::-webkit-scrollbar,
+.contact-one__form .bootstrap-select .dropdown-menu .inner::-webkit-scrollbar {
+  width: 6px;
+}
+
+.contact-one__form .bootstrap-select > .dropdown-menu::-webkit-scrollbar-track,
+.contact-one__form .bootstrap-select .dropdown-menu .inner::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.contact-one__form .bootstrap-select > .dropdown-menu::-webkit-scrollbar-thumb,
+.contact-one__form .bootstrap-select .dropdown-menu .inner::-webkit-scrollbar-thumb {
+  background: var(--floens-base, #C7844F);
+  border-radius: 3px;
+}
+
+/* Contact form alert response styling */
+.contact-one__form .result .alert {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
