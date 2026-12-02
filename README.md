@@ -1,154 +1,214 @@
-🌾 SDEXIM - Safe Delivery Import Export
-A dynamic, database-driven import-export business website with a secure administration panel. SDEXIM helps buyers explore agricultural products, view export information, download product catalogs, and submit business inquiries. Administrators can manage website content, customers, orders, and invoices from one place.
+# 🌍 SDEXIM – Safe Delivery Import Export
+
+> A professional Import-Export Business Website developed to showcase agricultural products, manage product catalogs, receive customer inquiries, and manage business operations through an admin panel.
+
 ---
-📸 Overview & Features
-SDEXIM is designed for an agricultural import-export business that supplies products such as garlic, rice, groundnut, millet, onion, and cumin to buyers in India and abroad.
-The application contains two main parts:
-Public Website: Presents company information, products, export details, downloadable catalogs, and a contact/inquiry form.
-Admin Panel: Provides authorized administrators with tools to manage website content and business records.
-✨ Key Features 
-🏠 Home Page & Slider: Displays the business website homepage with dynamic slider images.
-🏢 About Us: Presents company information and business details.
-🌾 Product Management: Displays agricultural products with names, codes, descriptions, specifications, and photographs.
-🚢 Export Information: Provides information about the company's export business and capabilities.
-📄 Catalog Management: Allows visitors to view and download product catalog PDF files.
-✉️ Contact & Inquiry Management: Collects buyer inquiries through the website and stores them for administrator review.
-🔐 Admin Authentication: Provides login, registration, session handling, and role-based access.
-📊 Admin Dashboard: Shows a summary of business information and dashboard analytics.
-👥 Customer & Company Management: Maintains customer and company records.
-🧾 Order Management: Allows administrators to create and manage orders containing multiple product lines.
-💰 Invoice Management: Calculates invoice totals and provides an invoice print view.
-🖼️ File Uploads: Stores product images and catalog PDF files in the application folders.
+
+## 📸 Overview & Features
+
+**SDEXIM** is designed to simplify import-export business operations by providing an online platform for displaying agricultural products and connecting international buyers with suppliers.
+
+The website focuses on products such as Garlic, Rice, Groundnut, Millets, Onion, and Cumin. It provides a user-friendly interface for customers and a dedicated admin panel for managing website content and business activities.
+
+### Key Features
+
+- 🌐 **Business Website:** Professional website to showcase the company's import-export business and services.
+- 📦 **Product Management:** Add, update, delete, and manage agricultural products.
+- 📚 **Product Catalog Management:** Upload and manage product catalogs and PDF files.
+- 🖼️ **Slider Management:** Manage homepage banners and promotional images.
+- 👥 **Customer Management:** Store and manage customer information.
+- 📩 **Contact Management:** Receive and manage customer inquiries through the contact form.
+- 🏢 **Company Management:** Maintain company information and business details.
+- 📄 **Invoice Management:** Manage invoice-related information.
+- 🛒 **Order Management:** Manage customer orders and order details.
+- 📊 **Admin Dashboard:** Display important business information and management statistics.
+- 🔐 **Admin Authentication:** Secure login system for authorized administration.
+- ✏️ **Rich Text Editor:** Manage product descriptions with formatted content.
+
 ---
-🛠️ Technology Stack
-Layer	Technology	Purpose
-Frontend	HTML5	Website structure
-Frontend	CSS3	Styling and responsive layouts
-Frontend	Bootstrap	Responsive grid, navigation, forms, and cards
-Frontend	JavaScript / jQuery	Interactive behaviour and client-side validation
-Backend	PHP 8.x	Server-side logic, sessions, form handling, and database operations
-Database	MySQL 8 / MariaDB	Stores users, products, catalogs, customers, orders, and inquiries
-Web Server	Apache	Runs the PHP application
-Local Environment	XAMPP	Local Apache, PHP, and MySQL environment
-Database Tool	phpMyAdmin	Database administration
-Code Editor	Visual Studio Code / Antigravity IDE	Project development
-Version Control	Git and GitHub	Source-code version management
+
+## 🛠️ Tech Stack & Architecture
+
+| Layer | Technology / Package |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript |
+| **UI Framework** | Bootstrap |
+| **Backend** | PHP |
+| **Database** | MySQL |
+| **Database Management** | phpMyAdmin |
+| **Local Server** | XAMPP (Apache) |
+| **Code Editor** | Visual Studio Code |
+| **File Management** | PHP File Upload |
+
 ---
-📂 Main Modules
-Public Website
-Home & Slider
-About Us
-Products & Product Details
-Export Information
-Catalog (PDF Download)
-Contact Us / Inquiry
-Admin Panel
-Login & Logout
-Dashboard
-Slider Management
-Product / Category Management
-Catalog Management
-Customer & Company Management
-Order / Invoice Management
-Inquiry (Contact) Management
-User Management
+
+## 📂 Database Structure
+
+The application uses a relational database named **db_sdexim** in MySQL.
+
+The database contains 10 tables:
+
+| No. | Table Name | Description |
+| :--- | :--- | :--- |
+| 1 | user | Stores admin/user information |
+| 2 | product | Stores product details |
+| 3 | catalog | Stores product catalog information |
+| 4 | slider | Manages website banners |
+| 5 | contact | Stores contact inquiries |
+| 6 | customer | Stores customer information |
+| 7 | company | Stores company details |
+| 8 | invoice_name | Manages invoice information |
+| 9 | order | Stores order information |
+| 10 | order_meta | Stores individual order details |
+
+**Database Relationships:**
+- `order_meta.Order_id` → `order.Order_Id`
+- `order_meta.product_id` → `product.Products_Id`
+
+The database structure follows **Third Normal Form (3NF)** to reduce data duplication and maintain data consistency.
+
 ---
-🗄️ Database
-The project uses a MySQL database. The database name specified in the technical description is `db_sdexim`.
-The database stores records related to:
-Admin and user accounts
-Products and product categories
-Catalogs and slider images
-Contact inquiries
-Customers and company details
-Orders and order items
-Invoice records
-The application uses primary keys and foreign-key relationships to connect related records. Uploaded product images and catalog PDFs are stored in server folders, while their file names are maintained in the database.
-Upload locations described in the project report:
-Product images: `image/products/`
-Catalog PDF files: `image/catalog/catalogPDF/`
+
+## 📂 Project Directory Structure
+
+```text
+sdexim/
+│
+├── project/
+│   ├── index.php
+│   ├── image/
+│   │   ├── products/
+│   │   └── catalog/
+│   │       └── catalogPDF/
+│   │
+│   └── [Website Pages & Assets]
+│
+├── Project/
+│   └── sdeximadmin/
+│       ├── dashboard.php
+│       └── [Admin Panel Files]
+│
+└── [Database SQL File]
+```
+
 ---
-🚀 Installation & Setup
-1. Install the Required Software
-Install:
-XAMPP
-Visual Studio Code (or another PHP editor)
-A modern web browser
-2. Copy the Project
-Start Apache and MySQL from the XAMPP Control Panel.
+
+## ⚡ Quick Start & Installation
+
+### Prerequisites
+
+- **XAMPP** (Apache and MySQL)
+- **PHP**
+- **MySQL Database**
+- **phpMyAdmin**
+- **Visual Studio Code**
+- Web Browser (Chrome recommended)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/sdexim.git
+
+cd sdexim
+```
+
+### 2. Move Project to XAMPP
+
 Copy the project folder into the XAMPP `htdocs` directory.
-Keep the project folder structure unchanged so that the public website and admin panel paths remain available.
-3. Configure the Database
-Open phpMyAdmin: `http://localhost/phpmyadmin/`
-Create the database named `db_sdexim` (or use the database name configured in your project).
-Import the project's SQL database file.
-Check the database connection settings in the project's database connection PHP file.
-Ensure the database host, username, password, and database name match your local MySQL configuration.
-> The SQL export file and database connection filename should be taken from the actual project folder; they are not specified in this README.
-4. Run the Website
-Open the public website in your browser:
+
 ```text
-http://localhost/sdexim/Project/
+C:\xampp\htdocs\sdexim
 ```
-5. Open the Admin Panel
-Open the administration panel:
+
+### 3. Start XAMPP Server
+
+Open XAMPP Control Panel and start:
+
+- Apache
+- MySQL
+
+### 4. Create Database
+
+Open phpMyAdmin:
+
 ```text
-http://localhost/sdexim/sdeximadmin/
+http://localhost/phpmyadmin
 ```
-The admin login page is used to access protected administration features. Use an account registered or configured for your local project.
+
+Create a new database:
+
+```sql
+CREATE DATABASE db_sdexim;
+```
+
+Import your project's SQL database file into `db_sdexim`.
+
+### 5. Configure Database Connection
+
+Update your PHP database connection configuration with your local MySQL settings.
+
+```php
+$host = "localhost";
+$username = "root";
+$password = "";
+$database = "db_sdexim";
+```
+
+### 6. Run the Website
+
+Open the website in your browser:
+
+**Main Website:**
+
+```text
+http://localhost/sdexim/project/
+```
+
+**Admin Panel:**
+
+```text
+http://localhost/sdexim/Project/sdeximadmin/dashboard.php
+```
+
 ---
-🔒 Security
-The project report describes the following security practices:
-Session-based authentication for protected admin pages.
-Role checks for administrator access.
-Server-side validation of submitted form data.
-Prepared statements for database queries using user input.
-Escaping output to reduce cross-site scripting (XSS) risks.
-Password protection and secure handling of user accounts.
-HTTPS and regular database/upload-folder backups for live deployment.
+
+## 📜 Main Modules
+
+| Module | Description |
+| :--- | :--- |
+| Website | Public-facing business website |
+| Dashboard | Admin dashboard and statistics |
+| Products | Product information management |
+| Catalog | Product catalog and PDF management |
+| Slider | Homepage banner management |
+| Customers | Customer information management |
+| Contact | Customer inquiry management |
+| Company | Company information management |
+| Orders | Customer order management |
+| Invoice | Invoice information management |
+
 ---
-🧪 Testing
-The project was tested using unit, integration, system, security, and user acceptance testing.
-Module	Test Cases	Final Status
-User Registration	3	All Pass
-User Login	4	All Pass
-Slider Management	4	All Pass
-Catalog Management	4	All Pass
-Invoice Management	5	All Pass
-Public Website & Inquiry	4	All Pass
-Total	24	All Pass
-The report records that 18 test cases passed in the first run and 6 failed initially due to validation issues. After corrections and retesting, all 24 test cases passed.
+
+## 🚀 Future Enhancements
+
+- Online payment integration.
+- Multi-language website support.
+- Advanced sales and business reports.
+- Email notifications for customer inquiries.
+- International buyer inquiry management.
+- Improved mobile responsiveness.
+
 ---
-🔮 Future Enhancements
-The following improvements are identified in the project report:
-Online payment gateway integration (UPI, cards, and net banking).
-Automatic e-mail and SMS notifications for inquiries and orders.
-Multi-language website support.
-Buyer login, order history, and order tracking.
-Export documentation and shipment tracking.
-Advanced product-wise and country-wise reports with Excel export.
-Search engine optimisation and website analytics.
-Android and iOS mobile applications.
+
+## 🤝 Contributing
+
+Suggestions, improvements, and contributions are welcome.
+
+Feel free to explore the project and suggest improvements to make the SDEXIM platform more efficient and user-friendly.
+
 ---
-👨‍💻 Project Information
-Detail	Information
-Project Name	SDEXIM – Safe Delivery Import Export
-Project Type	Import-Export Business Website with Admin Panel
-Student	Nevil Aghera
-Enrollment No.	92500584012
-Course	Master of Computer Applications (M.C.A.)
-Academic Year	2026–27
-University	Marwadi University
-Internal Guide	Dr. Ashwin Dobariya
-External Guide	Shyam Makadiya
-Company	Omnetlinks, Rajkot, Gujarat, India
----
-📚 References
-PHP Documentation
-MySQL Documentation
-MDN Web Docs
-Apache Friends – XAMPP
-OWASP Top 10
----
-SDEXIM – Safe Delivery Import Export  
-An import-export business website developed using HTML, CSS, Bootstrap, JavaScript, PHP, and MySQL.
+
+## 📄 License
+
+This project is developed for educational and business purposes.
+
