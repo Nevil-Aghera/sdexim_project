@@ -126,7 +126,7 @@ Open XAMPP Control Panel and start:
 
 - Apache
 - MySQL
-
+ 
 ### 4. Create Database
 
 Open phpMyAdmin:
