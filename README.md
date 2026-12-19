@@ -167,7 +167,7 @@ http://localhost/sdexim/project/
 **Admin Panel:**
 
 ```text
-http://localhost/sdexim/Project/sdeximadmin/dashboard.php
+http://localhost/sdexim/Project/sdeximadmin/login.php
 ```
 
 ---
