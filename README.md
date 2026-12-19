@@ -34,7 +34,7 @@ The website focuses on products such as Garlic, Rice, Groundnut, Millets, Onion,
 | **Frontend** | HTML5, CSS3, JavaScript |
 | **UI Framework** | Bootstrap |
 | **Backend** | PHP |
-| **Database** | MySQL |
+| **Database** | MySQL | 
 | **Database Management** | phpMyAdmin |
 | **Local Server** | XAMPP (Apache) |
 | **Code Editor** | Visual Studio Code |
