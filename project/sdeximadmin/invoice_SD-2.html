@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tax Invoice - SD-2</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111111;
+    margin: 0;
+    padding: 24px;
+    background-color: #f7f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .invoice-box {
+    width: 100%;
+    max-width: 860px;
+    background-color: #ffffff;
+    border: 1.5px solid #222222;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+  th, td {
+    border: 1px solid #444444;
+    padding: 6px 10px;
+    font-size: 12px;
+    vertical-align: middle;
+  }
+  .bg-blue {
+    background-color: #D6EEEE !important;
+  }
+  .text-center {
+    text-align: center;
+  }
+  .text-left {
+    text-align: left;
+  }
+  .text-right {
+    text-align: right;
+  }
+  .company-title {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #111111;
+    margin: 3px 0;
+  }
+  .company-subtitle {
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: #222222;
+  }
+  .section-title {
+    font-size: 13.5px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  .bold {
+    font-weight: bold;
+  }
+  .product-table th {
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  .product-table td {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .signature-cell {
+    width: 35%;
+    text-align: center;
+    vertical-align: middle;
+    padding: 8px 12px 6px 12px;
+    height: 96px;
+  }
+  .signature-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+  .signature-img-wrap {
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .signature-img {
+    height: 48px;
+    width: auto;
+    max-width: 130px;
+    object-fit: contain;
+  }
+  .signature-caption {
+    font-size: 11px;
+    color: #111111;
+    margin-top: 2px;
+  }
+</style>
+</head>
+<body>
+
+<div class="invoice-box">
+  <!-- Header Table -->
+  <table>
+    <tr class="bg-blue text-center">
+      <td colspan="3" style="padding: 10px;">
+        <div class="company-title">SD Exim Export</div>
+      </td>
+    </tr>
+    <tr class="text-center">
+      <td colspan="3" style="padding: 7px 10px;">
+        <div class="company-subtitle">
+          12, Export House, Gondal Road, Rajkot - 360002, Gujarat, India<br>
+          Mobile No.: <b>9726879997</b>, E-mail: <b>Sdimportexport111@gmail.com</b>
+        </div>
+      </td>
+    </tr>
+
+    <!-- Subheader: Cash Memo / TAX INVOICE / Original -->
+    <tr class="bg-blue">
+      <td style="width: 33.33%;" class="text-center bold">Cash Memo</td>
+      <td style="width: 33.34%;" class="text-center section-title">TAX INVOICE</td>
+      <td style="width: 33.33%;" class="text-center bold">Original</td>
+    </tr>
+
+    <!-- Customer & Invoice Info Row 1 -->
+    <tr>
+      <td class="text-left">M/S: <b>Ram</b></td>
+      <td class="text-left">Mobile Number: <b>5230145873</b></td>
+      <td class="text-left">Invoice No. :- <b>SD-2</b></td>
+    </tr>
+
+    <!-- Customer & Invoice Info Row 2 -->
+    <tr>
+      <td class="text-left">Company Name: <b>SD Exim Export</b></td>
+      <td class="text-left">GST Number: <b>24ABCDE1234F1Z5</b></td>
+      <td class="text-left">Date:- 17-10-2026</td>
+    </tr>
+  </table>
+
+  <!-- Product Table -->
+  <table class="product-table">
+    <tr class="bg-blue text-center">
+      <th style="width: 42%;">Name of Product</th>
+      <th style="width: 22%;">Product Code</th>
+      <th style="width: 10%;">Qty</th>
+      <th style="width: 13%;">Rate</th>
+      <th style="width: 13%;">Total</th>
+    </tr>
+    <tr class="text-center">
+      <td><b>Onion</b><br><span style="font-size: 11px; color: #333;">07031019</span></td>
+      <td>07031019</td>
+      <td>2</td>
+      <td>200.00</td>
+      <td>400.00</td>
+    </tr>
+    <tr class="text-center">
+      <td><b>Kiwi</b><br><span style="font-size: 11px; color: #333;">08105000</span></td>
+      <td>08105000</td>
+      <td>4</td>
+      <td>350.00</td>
+      <td>1400.00</td>
+    </tr>
+    <tr>
+      <td colspan="3" class="bold" style="padding-left: 10px;">GST NO. :- 24ABCDE1234F1Z5</td>
+      <td class="bg-blue text-center bold">Total &gt;&gt;&gt;</td>
+      <td class="text-center bold">1800 /-</td>
+    </tr>
+  </table>
+
+  <!-- Bank Details & Summary Table -->
+  <table>
+    <tr>
+      <td style="width: 64%; vertical-align: top; padding: 8px 12px; line-height: 1.65;">
+        <b>Note:</b> Please deposit by Cash / Cheque &amp; Net Transfer to Our Bank Details<br>
+        Bank Name: <b>HDFC</b>, A/C No.: <b>123456956123</b>, IFSC Code: <b>FGNN12365</b>
+      </td>
+      <td style="width: 23%;" class="text-center">Round off</td>
+      <td style="width: 13%;" class="text-center">0.00</td>
+    </tr>
+    <tr>
+      <td style="width: 64%; display: none;"></td>
+      <td class="text-center bold">Grand Total</td>
+      <td class="text-center bold">1800 /-</td>
+    </tr>
+    <tr>
+      <td class="bg-blue text-right bold" style="padding-right: 15px;">Amount in Words &gt;&gt;&gt;</td>
+      <td colspan="2" class="text-center" style="padding: 8px 10px; font-weight: 500;">One Thousand Eight Hundred Only</td>
+    </tr>
+  </table>
+
+  <!-- Terms & Signature Table -->
+  <table>
+    <tr class="bg-blue">
+      <td style="width: 64%;" class="text-left bold">Terms &amp; Conditions :</td>
+      <td style="width: 36%;" class="text-center bold">For, SD Exim Export</td>
+    </tr>
+    <tr>
+      <td style="width: 64%; vertical-align: top; padding: 8px 12px; line-height: 1.6; font-size: 11.5px;">
+        1. Goods once sold will not be taken back.<br>
+        2. Interest @18% p.a. will be charged if payment is not made within the due date.<br>
+        3. Our risk and responsibility ceases as soon as the goods leave our premises.<br>
+        4. &ldquo;Subject to Rajkot Jurisdiction only. E.&amp;O.E.&rdquo;
+      </td>
+      <td class="signature-cell">
+        <div class="signature-container">
+          <div class="signature-img-wrap">
+            <img src="data:image/png;base64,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" class="signature-img" alt="Signature">
+          </div>
+          <div class="signature-caption">(Authorised Signatory)</div>
+        </div>
+      </td>
+    </tr>
+    <tr class="bg-blue text-center">
+      <td colspan="2" style="padding: 6px; font-weight: 500; font-size: 11.5px;">
+        If You Have Any Query, Feel Free to Contact Us
+      </td>
+    </tr>
+  </table>
+</div>
+
+</body>
+</html>
