@@ -18,7 +18,7 @@ The website focuses on products such as Garlic, Rice, Groundnut, Millets, Onion,
 - 🖼️ **Slider Management:** Manage homepage banners and promotional images.
 - 👥 **Customer Management:** Store and manage customer information.
 - 📩 **Contact Management:** Receive and manage customer inquiries through the contact form.
-- 🏢 **Company Management:** Maintain company information and business details.
+- 🏢 **Company Management:** Maintain company information and business details. 
 - 📄 **Invoice Management:** Manage invoice-related information.
 - 🛒 **Order Management:** Manage customer orders and order details.
 - 📊 **Admin Dashboard:** Display important business information and management statistics.
